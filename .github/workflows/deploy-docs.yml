@@ -38,7 +38,17 @@ jobs:
         run: npm install -g mystmd
 
       - name: Build HTML
-        run: myst build --html
+        run: |
+          # book-theme 预渲染要拉本地内容服务（localhost:3100），偶发启动竞争导致 fetch failed，重试兜底
+          for attempt in 1 2 3; do
+            if myst build --html; then
+              exit 0
+            fi
+            echo "::warning::myst build 失败（第 ${attempt} 次），清理 _build 后重试"
+            rm -rf _build
+            sleep 5
+          done
+          exit 1
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
