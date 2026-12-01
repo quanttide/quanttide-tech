@@ -6,6 +6,7 @@
 
 ### 变更
 
+- 更新子模块：brochure(v0.1.0)，宣传册首发 v0.1.0——CHANGELOG 按 Keep a Changelog 惯例重写；qtclass 精简为课堂介绍（public.md）与合作方式（index.md）两页，撤社会招生三页；intro 公司简介三篇移除，Lite 公测公告已由 history(3b07bad) 承接
 - 更新子模块：history(3b07bad)，收录四业务线 Lite 公测公告（自宣传册 intro/ 原样迁入），注册「公司发展」目录
 - 更新子模块：profile(v0.2.0)，qtdata 八个内部项目迁出至私有仓 `quanttide-tech/qtdata-private` 并从 profile 仓历史清除；qtclass 档案按班次重整为三份班次材料；新增量潮营销云业务档案与咨询档案入口
 - 清除课堂与招聘并轨口径（2026-11-28 改为分级）：`data/library` 删旧稿《关于招聘处理阻塞的解释和课堂免费学员报名建议》并同步 myst toc；`data/context` 的 qtclass/insight lite、`data/insight` 的 business-lines-and-clouds / zero-trust-axiom / recruitment-crisis-as-funnel-strategy 三篇同步——预测篇按体例挂「前提已推翻」状态而非静默改写
