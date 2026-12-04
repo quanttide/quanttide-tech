@@ -49,6 +49,7 @@ apps 按职能分工：qtcloud 围绕 execute / connect 等职能（执行与连
 | qtconsult | `apps/qtconsult/` | 量潮咨询——企业咨询业务 |
 | qtdata | `apps/qtdata/` | 量潮数据——数据服务 |
 | qttech | `apps/qttech/` | 量潮科技前端（官网，代码按 `src/<scope>` 组织，当前 scope：site） |
+| qtweb | `apps/qtweb/` | 量潮开源社区（quanttide.com 门户） |
 
 以下产品仓库已取消子模块挂载，独立维护：
 

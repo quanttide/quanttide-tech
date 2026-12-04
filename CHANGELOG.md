@@ -4,6 +4,8 @@
 
 ## [Unreleased]
 
+- 挂载 `apps/qtweb`（quanttide/qtweb）：量潮开源社区，quanttide.com 门户（自根仓迁入）
+
 ### 变更
 
 - 更新子模块：journal(v0.1.0)，工作日志库首发 v0.1.0——CHANGELOG 按 Keep a Changelog 惯例重写；README 目录表补 qtconsult 行
