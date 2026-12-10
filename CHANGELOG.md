@@ -4,6 +4,7 @@
 
 ## [Unreleased]
 
+- 更新子模块：profile(17c5fe7)、context(edf44ca)，PSID 数据集检索站档案从 context 草稿入 profile 仓 `qtdata/psid/index.md`
 - 挂载 `apps/qtweb`（quanttide/qtweb）：量潮开源社区，quanttide.com 门户（自根仓迁入）
 
 ### 变更
