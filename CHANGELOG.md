@@ -4,7 +4,7 @@
 
 ## [Unreleased]
 
-- 更新子模块：profile(4e0aa98)、context(edf44ca)，PSID 检索站档案与麦肯锡营销案例档案入 profile 仓 `qtdata/`：PSID 自 context 草稿归位；麦肯锡写需求与线上配方抄录，附 `/qtdata/recipes` 原始返回
+- 更新子模块：profile(2199f9e)、context(edf44ca)，PSID 检索站与麦肯锡营销案例档案入 profile 仓 `qtdata/`，并按类别重组为 `market-management/` 与 `economic-modelling/`——每个文件夹一个类别，每条配方一对同名文件（`.md` 人读版 + `.json` 上架载荷）
 - 挂载 `apps/qtweb`（quanttide/qtweb）：量潮开源社区，quanttide.com 门户（自根仓迁入）
 
 ### 变更
