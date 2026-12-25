@@ -10,7 +10,7 @@
 - **新增挂载**：更新 `.gitmodules` 与 `README.md` 子模块表，并把新路径加入根目录 `myst.yml` 的 `project.exclude`、在 `index.md` 补链接
 - **取消挂载**：`git submodule deinit` + `git rm` + 清理 `.git/modules`，并同步 README
 
-操作命令见 [devops-submodule](./.agents/skills/devops-submodule/SKILL.md)。
+操作命令见 [qtcloud-github-submodule](https://github.com/quanttide/qtcloud-github/blob/main/assets/skills/qtcloud-github-submodule/SKILL.md)。
 
 ## 仓库分工与资产归属
 
@@ -55,12 +55,12 @@ CHANGELOG 中涉及子模块更新的条目，必须标注目标版本号：
 - 更新子模块：qtadmin(v0.2.0)、tutorial(v0.0.3)、roadmap(v0.0.2)
 ```
 
-版本号取自子模块自身的 git tag；未发布的子模块用 commit SHA 前 7 位。发布流程见 [devops-release](./.agents/skills/devops-release/SKILL.md)。
+版本号取自子模块自身的 git tag；未发布的子模块用 commit SHA 前 7 位。发布流程见 [qtcloud-github-release](https://github.com/quanttide/qtcloud-github/blob/main/assets/skills/qtcloud-github-release/SKILL.md)。
 
 ## SKILL 维护
 
-AI Agent 技能存放在 `.agents/skills/`，遵循 [Agent Skills 规范](https://agentskills.io/specification)。
+AI Agent 技能存放在 `.agents/skills/`，遵循 [Agent Skills 规范](https://agentskills.io/specification)。`devops-commit`、`devops-submodule`、`devops-release` 三条已迁到 qtcloud-github 仓（`assets/skills/`），改名 `qtcloud-github-commit`、`qtcloud-github-submodule`、`qtcloud-github-release`。
 
 ## 提交约定
 
-提交即推送（主仓库与子模块都推），除非明确说明只提交不推。提交信息用 Conventional Commits，规范见 [devops-commit](./.agents/skills/devops-commit/SKILL.md)。
+提交即推送（主仓库与子模块都推），除非明确说明只提交不推。提交信息用 Conventional Commits，规范见 [qtcloud-github-commit](https://github.com/quanttide/qtcloud-github/blob/main/assets/skills/qtcloud-github-commit/SKILL.md)。
