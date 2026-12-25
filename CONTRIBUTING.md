@@ -59,7 +59,7 @@ CHANGELOG 中涉及子模块更新的条目，必须标注目标版本号：
 
 ## SKILL 维护
 
-AI Agent 技能存放在 `.agents/skills/`，遵循 [Agent Skills 规范](https://agentskills.io/specification)。`devops-commit`、`devops-submodule`、`devops-release` 三条已迁到 qtcloud-github 仓（`assets/skills/`），改名 `qtcloud-github-commit`、`qtcloud-github-submodule`、`qtcloud-github-release`。
+AI Agent 技能存放在 `.agents/skills/`，遵循 [Agent Skills 规范](https://agentskills.io/specification)。`devops-commit`、`devops-submodule`、`devops-release`、`devops-review` 四条已迁到 qtcloud-github 仓（`assets/skills/`），改名 `qtcloud-github-commit`、`qtcloud-github-submodule`、`qtcloud-github-release`、`qtcloud-github-audit`。
 
 ## 提交约定
 

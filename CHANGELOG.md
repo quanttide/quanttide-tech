@@ -4,7 +4,7 @@
 
 ## [Unreleased]
 
-- Skill 三条迁出至 qtcloud-github 仓 `assets/skills/`：`devops-commit` → `qtcloud-github-commit`、`devops-submodule` → `qtcloud-github-submodule`、`devops-release` → `qtcloud-github-release`
+- Skill 四条迁出至 qtcloud-github 仓 `assets/skills/`：`devops-commit` → `qtcloud-github-commit`、`devops-submodule` → `qtcloud-github-submodule`、`devops-release` → `qtcloud-github-release`、`devops-review` → `qtcloud-github-audit`
 - 更新子模块：profile(2199f9e)、context(edf44ca)，PSID 检索站与麦肯锡营销案例档案入 profile 仓 `qtdata/`，并按类别重组为 `market-management/` 与 `economic-modelling/`——每个文件夹一个类别，每条配方一对同名文件（`.md` 人读版 + `.json` 上架载荷）
 - 挂载 `apps/qtweb`（quanttide/qtweb）：量潮开源社区，quanttide.com 门户（自根仓迁入）
 
