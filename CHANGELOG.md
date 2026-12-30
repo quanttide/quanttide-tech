@@ -26,6 +26,7 @@
 - 更新子模块：handbook(db48a5e)、gallery(v0.2.5)，工作日志手册 `qtadmin/work/journal.md` 从 handbook 迁入 gallery 并发 patch，注册 toc 与入口页工作板块
 - 更新子模块：gallery(1445ba0)，qtadmin 会议补日程与平台界限——日程发群即可，飞书日常 10 人以内、正式研讨会公司账号开到 25 人、超过换觅讯（上课专用）
 - 更新子模块：intention(58e66de)，qtclass 新增产品篇——AI 原生的产教融合众包生态定位、目标用户、三级火箭架构（site/lite/studio）、AI 原生创新点
+- 更新子模块：gallery(a84a738)、handbook(5280163)，qtclass 入口页与课程体系迁 gallery → handbook（入口覆盖为完整版，众包一节改指 practice/index.md）；gallery 的 `qtclass/crowd.md` 删除（handbook 侧众包已并入 practice/index.md）；两侧 myst.yml toc 同步
 
 ## [0.7.7] - 2026-11-12
 
